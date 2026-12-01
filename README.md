@@ -1,21 +1,21 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=fira+code&size=22&duration=3000&pause=1000&color=5865F2&center=true&v=true&width=600&lines=Hi%2C+I%27m+slitter-tech;Windows+%E2%80%A2+Python+%E2%80%A2+High-Performance+Systems;Open+Source+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=fira+code&size=22&duration=3000&pause=1000&color=5865F2&center=true&v=true&width=600&lines=Hi%2C+I%27m+subnetv;Building+high-performance+tools+for+Windows+and+beyond;Open+Source+Enthusiast" alt="Typing SVG" />
 </h1>
 
 <p align="center">
-  <b>Building fast, low-level tools for Windows · Python · Memory internals · Open source</b>
+  <b>High-performance systems · Windows · Python · Memory internals · Open source</b>
 </p>
 
 ---
 
 ## 👋 About Me
 
-I'm a developer focused on **high-performance Windows tools**, low-level systems programming, and open-source software. I love exploring memory management, process internals, and building utilities that solve real problems.
+I'm a developer focused on **high-performance systems**, low-level programming, and open-source software. I love exploring memory management, process internals, and building utilities that solve real problems.
 
-🔭 Currently working on: **[fastmem](https://github.com/slitter-tech/fastmem)** — high-performance memory read/write for Windows processes  
+🔭 Currently working on: [fastmem](https://github.com/subnetv/fastmem) — high-performance memory read/write for Windows processes  
 🌱 Learning: Rust, Windows internals, reverse engineering  
 💬 Ask me about: Python, Windows API, memory manipulation, performance optimization  
-📫 How to reach me: [Insert your email or Discord]  
+📫 How to reach me: [Discord — subnetovv](https://discord.com/users/1438136900807430176)  
 ⚡ Fun fact: I believe clean code is faster code.
 
 ---
@@ -29,8 +29,6 @@ I'm a developer focused on **high-performance Windows tools**, low-level systems
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=black" />
   <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 </p>
 
 ---
@@ -38,51 +36,21 @@ I'm a developer focused on **high-performance Windows tools**, low-level systems
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=slitter-tech&show_icons=true&theme=tokyonight&hide_border=true&title_color=5865F2&text_color=fff&icon_color=5865F2" alt="slitter-tech's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=subnetv&show_icons=true&theme=tokyonight&hide_border=true&title_color=5865F2&text_color=fff&icon_color=5865F2" alt="subnetv's GitHub stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=slitter-tech&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=slitter-tech&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=subnetv&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 </p>
 
 ---
 
 ## 🏆 Pinned Repositories
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://github.com/slitter-tech/fastmem">
-        <img src="https://repository-images.githubusercontent.com/0/0/slitter-tech/fastmem" width="200" alt="fastmem" />
-      </a>
-      <br />
-      <b>fastmem</b><br />
-      <i>High-performance memory read/write for Windows processes</i><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" />
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/slitter-tech/sonatafy-releases">
-        <img src="https://opengraph.githubassets.com/1/slitter-tech/sonatafy-releases" width="200" alt="sonatafy-releases" />
-      </a>
-      <br />
-      <b>sonatafy-releases</b><br />
-      <i>SonataFy release channel</i>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/slitter-tech/slitter-tech">
-        <img src="https://opengraph.githubassets.com/1/slitter-tech/slitter-tech" width="200" alt="Profile README" />
-      </a>
-      <br />
-      <b>slitter-tech</b><br />
-      <i>Profile README (this repo)</i>
-    </td>
-  </tr>
-</table>
+| Repository | Description |
+|------------|-------------|
+| [fastmem](https://github.com/subnetv/fastmem) | High-performance memory read/write for Windows processes |
+| [sonatafy-releases](https://github.com/subnetv/sonatafy-releases) | SonataFy release channel |
 
 ---
 
@@ -93,7 +61,7 @@ I'm a developer focused on **high-performance Windows tools**, low-level systems
     <td width="50">
       <input type="checkbox" disabled />
     </td>
-    <td>Publish 3+ open-source tools for Windows</td>
+    <td>Publish 3+ open-source tools</td>
   </tr>
   <tr>
     <td width="50">
@@ -120,15 +88,9 @@ I'm a developer focused on **high-performance Windows tools**, low-level systems
 ## ✨ Let's Connect
 
 <p align="center">
-  <a href="https://github.com/slitter-tech" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <!-- <a href="https://discord.gg/yourserver" target="_blank">
+  <a href="https://discord.com/users/1438136900807430176" target="_blank">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a> -->
-  <!-- <a href="https://twitter.com/yourhandle" target="_blank">
-    <img src="https://img.shields.io/badge/X/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a> -->
+  </a>
 </p>
 
 ---
@@ -138,5 +100,5 @@ I'm a developer focused on **high-performance Windows tools**, low-level systems
 </p>
 
 <!--
-**slitter-tech/slitter-tech** is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**subnetv/subnetv** is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
